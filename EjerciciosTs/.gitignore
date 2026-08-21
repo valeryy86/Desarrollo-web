@@ -1,0 +1,16 @@
+# Dependencias e instalaciones de paquetes
+node_modules/
+
+# Archivos compilados de JavaScript (para no subir los .js que genera TypeScript)
+*.js
+
+# Excepción: no ignorar archivos de configuración si los tuvieras en .js
+!jest.config.js
+
+# Registros de error e historial de logs
+*.log
+npm-debug.log*
+
+# Archivos de configuración del sistema operativo
+.DS_Store
+Thumbs.db
