@@ -2,3 +2,4 @@
 
 const nombres_estudiantes: string[] = ['Valery', 'Mariana', 'Samuel', 'Juan', 'Eduar'];
 console.log(nombres_estudiantes)
+
